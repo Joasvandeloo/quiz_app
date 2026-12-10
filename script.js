@@ -1,6 +1,7 @@
 console.log("Quiz ready");
 
 //screen elements
+const title = document.getElementById("title");
 const startScreen = document.getElementById("start-screen");
 const nameInput = document.getElementById("name-input");
 const startButton = document.getElementById("start-button");
@@ -94,6 +95,7 @@ startButton.addEventListener("click", (event) => {
     startScreen.classList.add("hidden");
     quizScreen.classList.remove("hidden");
     showQuestion();
+    title.textContent = "good luck " + playerName;
   }
 });
 
